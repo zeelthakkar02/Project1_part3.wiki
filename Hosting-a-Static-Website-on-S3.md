@@ -10,7 +10,7 @@
 - After creating the bucket, go to the **Properties** tab and scroll down to **Static website hosting**.
 - Enable static website hosting and set `index.html` as the homepage.
 - AWS will generate a **website endpoint URL** where your site will be hosted.
-![Static Website Hosting Settings](path/to/your-image.png)
+![Static Website Hosting Settings](https://github.com/zeelthakkar02/Project1_part3/blob/82aaf8c7efdf6f15a0032dad30a00f712d2efa5b/enabaling)
 
 
 ## Step 3: Uploading Website Files
