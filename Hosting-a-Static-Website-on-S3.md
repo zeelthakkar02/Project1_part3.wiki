@@ -16,7 +16,7 @@
 ## Step 3: Uploading Website Files
 - In the **Objects** tab of your S3 bucket, click on **Upload**.
 - Upload your **HTML**, **CSS**, and **JavaScript** files.
-![Uploading Files](path/to/your-image.png)
+![Uploading Files](https://github.com/zeelthakkar02/Project1_part3/blob/82aaf8c7efdf6f15a0032dad30a00f712d2efa5b/uploading%20files)
 
 
 ## Step 4: Setting Permissions
