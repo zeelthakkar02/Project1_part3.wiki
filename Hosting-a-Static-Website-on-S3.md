@@ -3,7 +3,7 @@
 - Click on **Create bucket**, enter a unique name, and select the region.
 - Ensure you uncheck **Block all public access** to make the website viewable by anyone.
 - Click **Create bucket**.
-![Bucket Creation Screen]()
+![Bucket Creation Screen](https://github.com/zeelthakkar02/Project1_part3/blob/82aaf8c7efdf6f15a0032dad30a00f712d2efa5b/create%20bucket)
 
 
 ## Step 2: Enabling Static Website Hosting
