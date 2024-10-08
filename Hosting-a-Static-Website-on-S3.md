@@ -1,3 +1,4 @@
+
 ## Step 1: Creating an S3 Bucket
 - First, navigate to the **S3** service on AWS.
 - Click on **Create bucket**, enter a unique name, and select the region.
@@ -45,7 +46,7 @@
 
 ## Step 5: Testing the Website
 - After the files are uploaded and made public, visit the **website endpoint URL** to test the website.
-
+<img width="955" alt="Screenshot 2024-10-08 000057" src="https://github.com/user-attachments/assets/1901787b-363e-496c-8f56-7fb7f5a19f90">
 
 
 
