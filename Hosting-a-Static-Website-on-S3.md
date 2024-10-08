@@ -3,16 +3,21 @@
 - Click on **Create bucket**, enter a unique name, and select the region.
 - Ensure you uncheck **Block all public access** to make the website viewable by anyone.
 - Click **Create bucket**.
-![]("C:\Users\Zeel\OneDrive\Pictures\Screenshots\Screenshot 2024-10-07 212026.png")
+![Bucket Creation Screen]()
+
 
 ## Step 2: Enabling Static Website Hosting
 - After creating the bucket, go to the **Properties** tab and scroll down to **Static website hosting**.
 - Enable static website hosting and set `index.html` as the homepage.
 - AWS will generate a **website endpoint URL** where your site will be hosted.
+![Static Website Hosting Settings](path/to/your-image.png)
+
 
 ## Step 3: Uploading Website Files
 - In the **Objects** tab of your S3 bucket, click on **Upload**.
 - Upload your **HTML**, **CSS**, and **JavaScript** files.
+![Uploading Files](path/to/your-image.png)
+
 
 ## Step 4: Setting Permissions
 - Make the files public by selecting them, clicking **Actions**, and choosing **Make public**.
@@ -33,9 +38,14 @@
 }
 
 ```
+![bucket policy](path/to/your-image.png)
+![Website Running](path/to/your-image.png)
+
+
 
 ## Step 5: Testing the Website
 - After the files are uploaded and made public, visit the **website endpoint URL** to test the website.
+
 
 
 
