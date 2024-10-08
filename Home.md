@@ -13,6 +13,6 @@ For detailed documentation, please refer to the following pages:
 - [Static Website Creation](https://github.com/zeelthakkar02/Project1_Part3/wiki/Hosting-a-static-website)
 - [S3 Bucket Setup](https://github.com/zeelthakkar02/Project1_Part3/wiki/Hosting-a-Static-Website-on-S3)
 - [Costs Involved](https://github.com/zeelthakkar02/Project1_Part3/wiki/Costs-Involved)
-- [YouTube Tutorial](https://www.youtube.com/watch?v=<your-video-id>)
+- [YouTube Video](https://youtu.be/lBAkFKm8s0Q)
 
 Let’s get started by exploring the sections below.
