@@ -32,7 +32,8 @@
   ]
 }
 
-```markdown
+```
+
 ## Step 5: Testing the Website
 - After the files are uploaded and made public, visit the **website endpoint URL** to test the website.
 
