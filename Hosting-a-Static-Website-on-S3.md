@@ -36,9 +36,9 @@
     }
   ]
 }
-
+(path/to/your-image.png
 ```
-![bucket policy](path/to/your-image.png)
+![bucket policy](https://github.com/zeelthakkar02/Project1_part3/blob/82aaf8c7efdf6f15a0032dad30a00f712d2efa5b/bucket%20policy)
 ![Website Running](path/to/your-image.png)
 
 
